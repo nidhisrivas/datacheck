@@ -1,0 +1,3 @@
+﻿MAIN GS Switch,Vlan ID,Descriptions,VRRP VIP GW,Master Router,Master Interface,Master IP,Backup Router,Backup Interface,Backup IP,DHCP,Routing-instance ,Comment
+gs10-8006-doc,90,Test_Data2-Script,10.12.0.65,dr10-msb-nwk,xe-1/0/5,10.12.0.66/28,dr10-hilh-nwk,xe-1/2/7,10.12.0.67/28,RBHS_DHCP,vpn-rbhs-legacy,
+gs10-8006-doc,491,Test_Data3-Script,10.12.0.17,dr10-msb-nwk,xe-1/0/5,10.12.0.98/29,dr10-hilh-nwk,xe-1/2/7,10.12.0.19/29,TBD,vpn-public-safety,
